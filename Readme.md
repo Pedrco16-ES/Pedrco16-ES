@@ -1,7 +1,6 @@
-# Readme.md
-# Hi 👋, I'm Pedro H Cobo
+#                                                         Olá 👋, Eu sou Pedro H Cobo
 
-🚀 **Estudante de Engenharia de Software**  
+🚀**Estudante de Engenharia de Software**  
 
 **Sobre mim** 
 ---Cursando Engenharia de Software na UNIVAG (5º de 8 semestres) 
