@@ -1,10 +1,9 @@
 # Readme.md
+# Hi 👋, I'm Pedro H Cobo
 
-                                          # Hi 👋, I'm Pedro H Cobo
+🚀 **Estudante de Engenharia de Software**  
 
-                                  🚀 **Estudante de Engenharia de Software**  
-
-                                               **Sobre mim** 
+**Sobre mim** 
 ---Cursando Engenharia de Software na UNIVAG (5º de 8 semestres) 
 👥 Participo uma equipe de 5 pessoas no Easy Read, um PWA offline com Vue 3 + TypeScript 
 🔐 Direcionando meus estudos para Cibersegurança, Segurança da Informação e Infraestrutura 
