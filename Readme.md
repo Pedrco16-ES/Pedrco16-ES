@@ -1,25 +1,17 @@
 # Readme.md
 
-# Hi 👋, I'm Pedro H Cobo
+                                          # Hi 👋, I'm Pedro H Cobo
 
-🚀 **Estudante de Engenharia de Software**  
-🇧🇷 Brazil
+                                  🚀 **Estudante de Engenharia de Software**  
 
-**Sobre mim** 
-Cursando Engenharia de Software na UNIVAG (5º de 8 semestres) 👥 Participo uma equipe de 5 pessoas no Easy Read, um PWA offline com Vue 3 + TypeScript 🔐 Direcionando meus estudos para Cibersegurança, Segurança da Informação e Infraestrutura 🌱 Estudando agora: Python, SQL e Sistemas Operacionais 📍 Varzea Grande, MT, Brasil Tecnologias
+                                               **Sobre mim** 
+---Cursando Engenharia de Software na UNIVAG (5º de 8 semestres) 
+👥 Participo uma equipe de 5 pessoas no Easy Read, um PWA offline com Vue 3 + TypeScript 
+🔐 Direcionando meus estudos para Cibersegurança, Segurança da Informação e Infraestrutura 
+🌱 Estudando agora: Python, SQL e Sistemas Operacionais 
+📍 Varzea Grande, MT, Brasil Tecnologias
 
 ---
-
-## 🌐 Onde Me Encontrar 
-
-<p align="left">
-  <a href="https://github.com/Pedrco16-ES">
-    <img src="https://img.shields.io/badge/GitHub-Pedrco16-ES-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://instagram.com/pedrco16">
-    <img src="https://img.shields.io/badge/Instagram-@pedrco16-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-</p>
 
 ## 🛠️ Tech Stack
 
@@ -49,8 +41,8 @@ Cursando Engenharia de Software na UNIVAG (5º de 8 semestres) 👥 Participo um
 ## 📊 GitHub Stats
 
 <p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=herbertcarnaubadesouza&show_icons=true&theme=tokyonight&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=herbertcarnaubadesouza&layout=compact&theme=tokyonight" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Pedrco-ES&show_icons=true&theme=tokyonight&count_private=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pedrco-ES&layout=compact&theme=tokyonight" />
 </p>
 
 ---
@@ -63,5 +55,7 @@ It's about building secure, reliable, and meaningful solutions that make a diffe
 ---
 
 🤝 Always open to collaboration, knowledge sharing, and innovative ideas.
+
 🔐 Passionate about technology, cybersecurity, and building a safer digital future.
+
 🚀 Let's learn, build, and grow together!
